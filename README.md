@@ -1,4 +1,4 @@
-# Slotsmith
+# Slotsmith: a class booking system in Java
 
 A Java booking system for a leisure centre, used from the terminal. Members book weekend classes, change or cancel them, and leave a rating after they attend.
 

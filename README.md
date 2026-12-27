@@ -2,6 +2,8 @@
 
 A Java booking system for a leisure centre, used from the terminal. Members book weekend classes, change or cancel them, and leave a rating after they attend.
 
+![Booking a yoga class, then being refused the same class twice](booking.png)
+
 ## What it does
 
 - Four places per class, and it refuses a fifth person or a double booking.
@@ -11,7 +13,7 @@ A Java booking system for a leisure centre, used from the terminal. Members book
 
 ## Run it
 
-You need Java 17 and Maven.
+You need Java 17 or newer and Maven.
 
 ```bash
 mvn package

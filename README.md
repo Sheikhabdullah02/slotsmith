@@ -27,6 +27,10 @@ Try member `M001`. The members and classes are sample data.
 
 `mvn test` runs seven tests of the booking rules. One covers a bug I fixed: typing `m001` instead of `M001` used to get past the double-booking check.
 
+## Also here
+
+[**Mixtapestry**](mixtapestry/): another Java app for the terminal, for building and reordering playlists.
+
 ## Limits
 
 Bookings are kept in memory and disappear when you close it. There are no passwords, so anyone who knows a member number can use it.
